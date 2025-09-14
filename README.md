@@ -56,6 +56,4 @@ git clone https://github.com/Quinnnaira/admin-dashboard/
 
 
 
-## Support
 
-If you find this project helpful, please consider giving it a star on GitHub. Your support helps us continue developing and maintaining this .
