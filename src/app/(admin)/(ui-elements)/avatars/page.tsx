@@ -5,9 +5,9 @@ import { Metadata } from "next";
 import React from "react";
 
 export const metadata: Metadata = {
-  title: "Next.js Avatars | TailAdmin - Next.js Dashboard Template",
+  title: " Avatars | Quinnnaira -  Dashboard ",
   description:
-    "This is Next.js Avatars page for TailAdmin - Next.js Tailwind CSS Admin Dashboard Template",
+    "This is  Avatars page for Quinnnaira Admin Dashboard ",
 };
 
 export default function AvatarPage() {
@@ -16,7 +16,6 @@ export default function AvatarPage() {
       <PageBreadcrumb pageTitle="Avatar" />
       <div className="space-y-5 sm:space-y-6">
         <ComponentCard title="Default Avatar">
-          {/* Default Avatar (No Status) */}
           <div className="flex flex-col items-center justify-center gap-5 sm:flex-row">
             <Avatar src="/images/user/user-01.jpg" size="xsmall" />
             <Avatar src="/images/user/user-01.jpg" size="small" />

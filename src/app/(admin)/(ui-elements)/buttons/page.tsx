@@ -6,9 +6,9 @@ import { Metadata } from "next";
 import React from "react";
 
 export const metadata: Metadata = {
-  title: "Next.js Buttons | TailAdmin - Next.js Dashboard Template",
+  title: " Buttons | Quinnnaira -  Dashboard ",
   description:
-    "This is Next.js Buttons page for TailAdmin - Next.js Tailwind CSS Admin Dashboard Template",
+    "This is  Buttons page for Quinnnaira Admin Dashboard ",
 };
 
 export default function Buttons() {
@@ -16,7 +16,6 @@ export default function Buttons() {
     <div>
       <PageBreadcrumb pageTitle="Buttons" />
       <div className="space-y-5 sm:space-y-6">
-        {/* Primary Button */}
         <ComponentCard title="Primary Button">
           <div className="flex items-center gap-5">
             <Button size="sm" variant="primary">
@@ -27,7 +26,6 @@ export default function Buttons() {
             </Button>
           </div>
         </ComponentCard>
-        {/* Primary Button with Start Icon */}
         <ComponentCard title="Primary Button with Left Icon">
           <div className="flex items-center gap-5">
             <Button size="sm" variant="primary" startIcon={<BoxIcon />}>
@@ -38,7 +36,6 @@ export default function Buttons() {
             </Button>
           </div>
         </ComponentCard>{" "}
-        {/* Primary Button with Start Icon */}
         <ComponentCard title="Primary Button with Right Icon">
           <div className="flex items-center gap-5">
             <Button size="sm" variant="primary" endIcon={<BoxIcon />}>
@@ -49,10 +46,8 @@ export default function Buttons() {
             </Button>
           </div>
         </ComponentCard>
-        {/* Outline Button */}
         <ComponentCard title="Secondary Button">
           <div className="flex items-center gap-5">
-            {/* Outline Button */}
             <Button size="sm" variant="outline">
               Button Text
             </Button>
@@ -61,7 +56,6 @@ export default function Buttons() {
             </Button>
           </div>
         </ComponentCard>
-        {/* Outline Button with Start Icon */}
         <ComponentCard title="Outline Button with Left Icon">
           <div className="flex items-center gap-5">
             <Button size="sm" variant="outline" startIcon={<BoxIcon />}>
@@ -72,7 +66,6 @@ export default function Buttons() {
             </Button>
           </div>
         </ComponentCard>{" "}
-        {/* Outline Button with Start Icon */}
         <ComponentCard title="Outline Button with Right Icon">
           <div className="flex items-center gap-5">
             <Button size="sm" variant="outline" endIcon={<BoxIcon />}>
